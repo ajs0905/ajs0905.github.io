@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<path d="M24 11L15 3M40 11L49 3" stroke="#a0a3ab" stroke-width="3" stroke-linecap="round"/>
+<rect x="3" y="10" width="58" height="50" rx="11" fill="#2e3137"/>
+<rect x="9" y="15" width="46" height="31" rx="6" fill="#d4f24a"/>
+<g fill="#121316"><rect x="18.5" y="19.5" width="3" height="3"/><rect x="21.5" y="19.5" width="3" height="3"/><rect x="24.5" y="19.5" width="3" height="3"/><rect x="15.5" y="22.5" width="3" height="3"/><rect x="27.5" y="22.5" width="3" height="3"/><rect x="15.5" y="25.5" width="3" height="3"/><rect x="27.5" y="25.5" width="3" height="3"/><rect x="15.5" y="28.5" width="3" height="3"/><rect x="18.5" y="28.5" width="3" height="3"/><rect x="21.5" y="28.5" width="3" height="3"/><rect x="24.5" y="28.5" width="3" height="3"/><rect x="27.5" y="28.5" width="3" height="3"/><rect x="15.5" y="31.5" width="3" height="3"/><rect x="27.5" y="31.5" width="3" height="3"/><rect x="15.5" y="34.5" width="3" height="3"/><rect x="27.5" y="34.5" width="3" height="3"/><rect x="15.5" y="37.5" width="3" height="3"/><rect x="27.5" y="37.5" width="3" height="3"/><rect x="39.5" y="19.5" width="3" height="3"/><rect x="42.5" y="19.5" width="3" height="3"/><rect x="45.5" y="19.5" width="3" height="3"/><rect x="42.5" y="22.5" width="3" height="3"/><rect x="42.5" y="25.5" width="3" height="3"/><rect x="42.5" y="28.5" width="3" height="3"/><rect x="42.5" y="31.5" width="3" height="3"/><rect x="33.5" y="34.5" width="3" height="3"/><rect x="42.5" y="34.5" width="3" height="3"/><rect x="36.5" y="37.5" width="3" height="3"/><rect x="39.5" y="37.5" width="3" height="3"/></g>
+<circle cx="28" cy="53" r="2.4" fill="#d4f24a"/>
+<circle cx="36" cy="53" r="2.4" fill="#121316"/>
+</svg>
