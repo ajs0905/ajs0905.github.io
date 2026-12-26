@@ -65,11 +65,11 @@ function WordTile({ word }) {
 function Header() {
   return (
     <header className="sticky top-0 z-20 border-b border-line bg-bg">
-      <div className="wrap flex h-16 items-center justify-between gap-4">
-        <button onClick={scrollToTop} className="font-display text-lg whitespace-nowrap transition-colors duration-150 ease-out hover:text-acc" aria-label="Back to top">
+      <div className="wrap flex min-h-16 flex-wrap items-center justify-between gap-x-2">
+        <button onClick={scrollToTop} className="min-h-11 font-display text-[clamp(1rem,4.8vw,1.125rem)] whitespace-nowrap transition-colors duration-150 ease-out hover:text-acc" aria-label="Back to top">
           {PROFILE.handle}
         </button>
-        <nav aria-label="Sections" className="flex items-center gap-1">
+        <nav aria-label="Sections" className="site-nav">
           {NAV.map(label => (
             <button key={label} onClick={() => scrollToId(label.toLowerCase())} className="nav-link">
               {label}
@@ -85,7 +85,7 @@ function Hero() {
   return (
     <section className="wrap py-16 md:py-28">
       <p className="font-medium text-acc">Hi, I'm Adrian!</p>
-      <h1 className="mt-4 max-w-[14ch] font-display text-[clamp(44px,7.4vw,96px)] leading-[1.02]">
+      <h1 className="mt-4 max-w-[14ch] font-display text-[clamp(32px,11.8vw,44px)] sm:text-[clamp(44px,7.4vw,96px)] leading-[1.02]">
         I like games and building stuff.
       </h1>
       <p className="mt-6 max-w-[46ch] text-lg text-mute">
@@ -108,15 +108,15 @@ function ProjectTile({ p }) {
 
 function ProjectCard({ p }) {
   return (
-    <article className="flex flex-col overflow-hidden rounded-lg border border-line bg-panel transition-colors duration-150 ease-out hover:border-acc">
+    <article className="flex min-w-0 flex-col overflow-hidden rounded-lg border border-line bg-panel transition-colors duration-150 ease-out hover:border-acc">
       <div className="relative aspect-[16/10] overflow-hidden border-b border-line bg-raise">
-        <span className="absolute top-4 left-4 z-10 rounded bg-bg px-2 py-1 text-xs font-medium whitespace-nowrap">{p.kind}</span>
+        <span className="absolute top-4 left-4 z-10 mr-4 rounded bg-bg px-2 py-1 text-xs font-medium">{p.kind}</span>
         <ProjectTile p={p} />
       </div>
-      <div className="flex grow flex-col gap-4 p-6 md:p-7">
+      <div className="flex grow flex-col gap-4 p-5 min-[360px]:p-6 md:p-7">
         <div>
           <p className="font-mono text-xs text-mute">{p.status ? `${p.year}, ${p.status}` : p.year}</p>
-          <h3 className="mt-2 font-display text-[clamp(22px,2.4vw,28px)] leading-tight">{p.title}</h3>
+          <h3 className="mt-2 font-display text-[clamp(18px,6.6vw,22px)] md:text-[clamp(22px,2.4vw,28px)] leading-tight">{p.title}</h3>
         </div>
         <p className="leading-relaxed text-mute">{p.blurb}</p>
         {p.tags.length > 0 && (
@@ -147,7 +147,7 @@ function Projects() {
   return (
     <section id="projects" aria-labelledby="projects-title" className="wrap py-20 md:py-28">
       <SectionTitle id="projects-title" title="Projects" />
-      <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+      <div className="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
         {PROJECTS.map(p => <ProjectCard key={p.id} p={p} />)}
       </div>
     </section>
@@ -167,13 +167,13 @@ function About() {
   return (
     <section id="about" aria-labelledby="about-title" className="wrap border-t border-line py-20 md:py-28">
       <SectionTitle id="about-title" title="About me" />
-      <div className="grid gap-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-16">
+      <div className="grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-16">
         <div>
           <div className="space-y-5 text-lg leading-relaxed">
             <p>I'm Adrian, a fourth-year Computer Science student at FEU Institute of Technology, specializing in Software Engineering. I'm into game development and design, software development, and a bit of AI and machine learning.</p>
             <p>I like games, and I'm always up to learn and study new things. I also like coffee. Yes, I mentioned it already. It's that important.</p>
           </div>
-          <div className="mt-12 grid gap-8 sm:grid-cols-2">
+          <div className="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2">
             {SKILLS.map(g => (
               <div key={g.name}>
                 <h3 className="mb-3 text-sm font-medium text-mute">{g.name}</h3>
@@ -185,7 +185,7 @@ function About() {
           </div>
         </div>
 
-        <div className="rounded-lg border border-line bg-panel p-6 md:p-8">
+        <div className="rounded-lg border border-line bg-panel p-5 min-[360px]:p-6 md:p-8">
           <Group title="Education">
             <p className="font-medium">{EDUCATION.degree}</p>
             <p className="mt-1 text-mute">{EDUCATION.school}</p>
@@ -235,7 +235,7 @@ function Contact() {
 
   return (
     <section id="contact" aria-labelledby="contact-title" className="wrap pb-16">
-      <div className="rounded-lg border border-line bg-panel px-6 py-10 md:px-12 md:py-14">
+      <div className="rounded-lg border border-line bg-panel px-5 py-10 min-[360px]:px-6 md:px-12 md:py-14">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <h2 id="contact-title" className="font-display text-[clamp(32px,4.6vw,52px)] leading-tight">Send me a message</h2>
